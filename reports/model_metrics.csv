@@ -1,0 +1,6 @@
+Metric,Value
+MAE,2.657
+R2,0.882
+Model,XGBoost
+Dataset_Size,250
+Features,14
